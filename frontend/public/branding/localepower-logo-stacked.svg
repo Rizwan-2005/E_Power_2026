@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none" role="img" aria-label="localEpower">
+  <g transform="translate(76 8) scale(0.8)" stroke="#0B1F3A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 50 C56 26, 70 18, 80 30" />
+    <path d="M68 58 C68 20, 96 14, 102 52" />
+    <path d="M58 36 H78" stroke-width="6.5" />
+    <path d="M36 48 H118" />
+    <path d="M36 48 L22 142 L40 132 L54 148 L98 136" />
+    <path d="M36 48 L54 148" />
+    <path d="M80 30 C86 38, 88 54, 96 102" />
+    <path d="M90 62 H174 C180 62, 183 67, 181 73 L170 100 C168 104, 164 106, 160 106 H100" />
+    <path d="M104 77 H172" stroke-width="6" />
+    <path d="M108 91 H166" stroke-width="6" />
+    <path d="M126 62 L129 106" stroke-width="6" />
+    <path d="M150 62 L146 106" stroke-width="6" />
+    <path d="M104 122 H166" stroke-width="7.5" />
+  </g>
+  <circle cx="170.4" cy="123.2" r="8.8" fill="#0B1F3A" />
+  <circle cx="200.8" cy="123.2" r="8.8" fill="#0B1F3A" />
+  <text x="160" y="190" text-anchor="middle" fill="#0B1F3A" font-family="'Times New Roman', Times, Georgia, serif" font-size="48" font-weight="700" letter-spacing="-0.4">localEpower</text>
+</svg>
